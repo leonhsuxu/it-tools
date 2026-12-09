@@ -16,7 +16,7 @@ const { locale } = useI18n();
 
 syncRef(
   locale,
-  useStorage('locale', useStorage('locale', 'zh'),
+  useStorage('locale', 'zh'),
 );
 </script>
 
